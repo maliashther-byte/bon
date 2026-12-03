@@ -1,0 +1,143 @@
+# ============================================================
+#                    MRS ORBIE CONFIG
+# ============================================================
+
+# =========================
+# DISCORD BOT
+# =========================
+DISCORD_TOKEN=MTU3NjY5MDg4NDA3Mjk2NDI0Ng.GC-y2T.BiopdzSAOsv0YsR7uqEZE2zNzYsON5bahw94LA
+DISCORD_CLIENT_ID=1576690884072964246
+BOT_OWNER_ID=1159932392908279849
+BOT_PREFIX=!
+Bot_Name=Phantomz questor
+
+# =========================
+# SUPPORT / COMMUNITY
+# =========================
+SUPPORT_SERVER_URL=https://discord.gg/WbesAzYZxv
+SUPPORT_SERVER_NAME=Phantomz questor support
+
+# =========================
+# BOT BRANDING
+# =========================
+BOT_DESCRIPTION=Your questor bot in discord
+BOT_FOOTER=Phantomz questor • Quest Assistant
+DEVELOPER_NAME=r56l
+
+# =========================
+# THEME
+# =========================
+# Preset name for your own reference. Colors below control the actual UI.
+THEME=indigo
+THEME_PRIMARY=#7b61ff
+THEME_SECONDARY=#5ce1e6
+THEME_BACKGROUND=#0d0e17
+THEME_CARD=#151726
+THEME_CARD_SECONDARY=#1e2136
+THEME_TEXT=#ffffff
+THEME_MUTED=#9da2bf
+THEME_SUCCESS=#2ecc71
+THEME_WARNING=#f39c12
+THEME_ERROR=#e74c3c
+
+
+# =========================
+# DASHBOARD
+# =========================
+DASHBOARD_ENABLED=true
+DASHBOARD_NAME=Phantomz questor Dashboard
+DASHBOARD_URL=bob.freesrv.com
+DASHBOARD_HOST=0.0.0.0
+DASHBOARD_PORT=17216
+DASHBOARD_PASSWORD=6767
+DASHBOARD_AUTO_REFRESH=true
+DASHBOARD_REFRESH_INTERVAL=5000
+
+# =========================
+# DATABASE
+# =========================
+MONGODB_URI=mongodb+srv://maliashther2_db_user:GPNJYwgogVUfZheH@cluster0.tcgsvnp.mongodb.net/test
+MONGODB_DB_NAME=test
+
+# =========================
+# QUEST SYSTEM
+# =========================
+QUEST_ENABLED=true
+QUESTALL_ENABLED=true
+AUTOQUEST_ENABLED=true
+QUEST_COOLDOWN=45
+
+# =========================
+# PREMIUM
+# =========================
+PREMIUM_ENABLED=true
+PREMIUM_7D_DAYS=7
+PREMIUM_30D_DAYS=30
+PREMIUM_LIFETIME=true
+MAX_MAIN_ACCOUNTS=1
+MAX_ALT_ACCOUNTS=1
+
+# =========================
+# ORBIE POINTS
+# =========================
+POINTS_ENABLED=true
+POINTS_PER_INVITE=1
+QUESTALL_PRICE=5
+AUTOQUEST_3D_PRICE=15
+PREMIUM_7D_PRICE=20
+PREMIUM_LIFETIME_PRICE=50
+
+# =========================
+# PREMIUM KEYS
+# =========================
+PREMIUM_KEYS_ENABLED=true
+PREMIUM_KEY_LENGTH=6
+KEY_7D_REDEEM_WINDOW=7
+KEY_30D_REDEEM_WINDOW=30
+KEY_LIFETIME_REDEEM_WINDOW=30
+
+# =========================
+# LOGGING
+# =========================
+LOGGING_ENABLED=true
+WEBHOOK_LOG_URL=https://discord.com/api/webhooks/1576694055855853859/18VmdIDzu5GOLLPY1JJIdv2oXqUdb0o4lljLXhn6cUwDiZc-dsC7Nnwcki_GjV5nWE_p
+
+# =========================
+# INVITE SYSTEM
+# =========================
+INVITE_TRACKING_ENABLED=true
+INVITE_POINT_REWARD=true
+
+# =========================
+# EMOJIS
+# =========================
+# On every start the bot uploads any image in assets/emojis/ that is missing from
+# its Application Emojis (names = file names). Existing emojis are never touched.
+# The bot then uses those uploaded emojis everywhere. Run $emojis (owner) to re-sync.
+EMOJI_AUTO_SYNC=true
+
+# =========================
+# FOOTER
+# =========================
+FOOTER_GIF=assets/mrs-orbie-footer.gif
+FOOTER_ENABLED=false
+
+# =========================
+# PRESENCE
+# =========================
+PRESENCE_ENABLED=true
+PRESENCE_TEXT=Questing with {guilds} servers
+PRESENCE_TYPE=WATCHING
+
+# =========================
+# SECURITY
+# =========================
+OWNER_ONLY_COMMANDS=true
+PREMIUM_KEY_ONE_TIME=true
+DASHBOARD_OWNER_ONLY=true
+
+# =========================
+# DEBUG / NODE
+# =========================
+DEBUG=false
+NODE_ENV=production
